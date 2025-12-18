@@ -1,0 +1,20 @@
+[package]
+name = "transaction-service"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1.37", features = ["macros", "rt-multi-thread"] }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+sqlx = { version = "0.7", features = ["runtime-tokio", "postgres", "uuid", "macros"] }
+uuid = { version = "1.8", features = ["v4", "serde"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+
+hmac = "0.12"
+sha2 = "0.10"
+
+dotenvy = "0.15"
